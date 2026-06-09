@@ -2,10 +2,10 @@
 
 class Database
 {
-    private $host = "localhost";
-    private $username = "root";
-    private $password = "";
-    private $dbname = "blood_bank";
+    private $host = "sql101.infinityfree.com";
+    private $username = "if0_42129506";
+    private $password = "BPLygCcET7o21";
+    private $dbname = "if0_42129506_blood_bank_mangement_system";
 
     public function connect()
     {
